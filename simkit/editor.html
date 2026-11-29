@@ -1,0 +1,417 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Day 17 · Rà nhãn</title>
+<style>
+body{font:16px system-ui,sans-serif;margin:1.5rem;background:#f7f8fa;color:#142337}
+nav,fieldset{margin:.75rem 0;padding:.6rem} button,select,input,textarea{font:inherit;margin:.2rem}
+.workspace{display:grid;grid-template-columns:minmax(0,1fr) minmax(15rem,20rem);gap:1rem;align-items:start}
+canvas{display:block;width:100%;max-height:70vh;touch-action:none;background:#111;cursor:crosshair}
+canvas.pan{cursor:grab} canvas.pan:active{cursor:grabbing}
+fieldset{min-width:0} label{display:block;margin:.35rem 0}
+input[type=number]{width:5rem} textarea{box-sizing:border-box;width:100%}
+#hover{min-height:1.5em;margin:.3rem 0;font-variant-numeric:tabular-nums}
+@media(max-width:760px){body{margin:.75rem}.workspace{grid-template-columns:minmax(0,1fr);gap:0}}
+</style>
+<h1 id="title"></h1>
+<nav>
+  <button id="previous">Trước</button><select id="frames" aria-label="Ảnh"></select><button id="next">Sau</button>
+  <button id="toggle" aria-pressed="false">Ẩn box</button><button id="save">Tải XML</button>
+  <button id="csv" hidden>Tải CSV mẫu QC</button>
+</nav>
+<div class="workspace">
+  <div>
+    <button id="zoomIn" title="Phóng to (+)">+</button><button id="zoomOut" title="Thu nhỏ (-)">−</button>
+    <button id="fit">Toàn ảnh</button><button id="focus" disabled>Phóng box đã chọn</button>
+    <button id="pan" aria-pressed="false">Kéo ảnh</button>
+    <canvas id="view" tabindex="0" aria-label="Ảnh và các box"></canvas>
+    <p id="hover"></p>
+  </div>
+  <fieldset id="controls">
+    <legend>Rectangle</legend>
+    <p>Bấm vào box nhỏ nhất tại điểm chọn. Kéo để thêm box. Lăn chuột để zoom.</p>
+    <label>Box <select id="boxes"></select></label><label>Lớp <select id="label"></select></label>
+    <label>x trái <input id="x1" type="number" step="any"></label>
+    <label>y trên <input id="y1" type="number" step="any"></label>
+    <label>x phải <input id="x2" type="number" step="any"></label>
+    <label>y dưới <input id="y2" type="number" step="any"></label>
+    <label><input id="occluded" type="checkbox">occluded</label>
+    <label><input id="truncated" type="checkbox">truncated</label>
+    <button id="apply" type="button">Áp dụng tọa độ</button>
+    <button id="remove" type="button">Xóa box</button><button id="undo" type="button">Hoàn tác</button>
+  </fieldset>
+  <fieldset id="qc" hidden>
+    <legend>Rà mẫu QC</legend>
+    <p id="progress"></p>
+    <label><input id="checked" type="checkbox">Đã kiểm tra</label>
+    <label>Loại lỗi <select id="errorType"></select></label>
+    <label>Lỗi critical <select id="critical"><option>no</option><option>yes</option></select></label>
+    <label>Ghi chú <textarea id="note" rows="3"></textarea></label>
+  </fieldset>
+</div>
+<p id="message" role="status"></p>
+<script type="application/json" id="dataset">__DATA__</script>
+<script>
+const el = id => document.getElementById(id);
+const data = JSON.parse(el("dataset").textContent);
+const canvas = el("view"), ctx = canvas.getContext("2d");
+const coords = ["x1", "y1", "x2", "y2"];
+const editable = data.task !== "qc";
+const draftKey = "day17:" + data.draft;
+const history = [];
+let frameIndex, frame, image, selected = -1, visible = true, drag = null, panMode = false;
+let zoom = 1, offsetX = 0, offsetY = 0, width = 0, height = 0, ratio = 1;
+let dirty = false, restored = false;
+const scale = () => zoom * Math.min(width / frame.width, height / frame.height);
+const clone = object => JSON.parse(JSON.stringify(object));
+
+try {
+  const saved = JSON.parse(localStorage.getItem(draftKey));
+  if (saved && editable && saved.boxes?.length === data.images.length) {
+    data.images.forEach((item, i) => item.boxes = saved.boxes[i]);
+    restored = true;
+  } else if (saved && !editable && saved.rows?.length === data.images.length) {
+    data.qc.rows = saved.rows;
+    restored = true;
+  }
+} catch (_) {
+  // Local files can run with storage disabled by the browser.
+}
+
+function saveDraft() {
+  try {
+    const draft = editable ? {boxes: data.images.map(item => item.boxes)} : {rows: data.qc.rows};
+    localStorage.setItem(draftKey, JSON.stringify(draft));
+    dirty = false;
+    el("message").textContent = "Đã lưu nháp trong trình duyệt. Tải tệp để nộp.";
+  } catch (_) {
+    dirty = true;
+    el("message").textContent = "Trình duyệt không lưu được nháp. Tải tệp trước khi đóng trang.";
+  }
+}
+
+el("title").textContent = data.title;
+el("controls").hidden = !editable;
+el("save").hidden = !editable;
+el("qc").hidden = editable;
+el("csv").hidden = editable;
+data.images.forEach((item, i) => el("frames").add(new Option(item.group ? item.group + " · " + item.name : item.name, i)));
+data.classes.forEach(label => el("label").add(new Option(label)));
+if (!editable) {
+  el("errorType").add(new Option("Chọn loại lỗi", ""));
+  data.qc.errors.forEach(kind => el("errorType").add(new Option(kind)));
+}
+
+function constrainPan() {
+  const s = scale(), w = frame.width * s, h = frame.height * s;
+  offsetX = w <= width ? (width - w) / 2 : Math.max(width - w, Math.min(0, offsetX));
+  offsetY = h <= height ? (height - h) / 2 : Math.max(height - h, Math.min(0, offsetY));
+}
+
+function paint(bounds) {
+  const s = scale();
+  if (!s) return;
+  ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
+  ctx.clearRect(0, 0, width, height);
+  ctx.translate(offsetX, offsetY);
+  ctx.scale(s, s);
+  if (image.complete && image.naturalWidth) ctx.drawImage(image, 0, 0);
+  ctx.lineWidth = 1.5 / s;
+  ctx.font = 12 / s + "px sans-serif";
+  if (visible) frame.boxes.forEach((box, i) => {
+    const [x, y, r, b] = box.bounds;
+    ctx.strokeStyle = i === selected ? "#ffe202" : "#36f7de";
+    ctx.fillStyle = ctx.strokeStyle;
+    ctx.strokeRect(x, y, r - x, b - y);
+    ctx.fillText(box.label, x, Math.max(y - 2 / s, 12 / s));
+  });
+  if (bounds) {
+    const [x, y, r, b] = bounds;
+    ctx.strokeStyle = "#ffe202";
+    ctx.strokeRect(x, y, r - x, b - y);
+  }
+}
+
+function resize() {
+  const rect = canvas.getBoundingClientRect();
+  width = rect.width;
+  height = rect.height;
+  ratio = window.devicePixelRatio || 1;
+  canvas.width = Math.round(width * ratio);
+  canvas.height = Math.round(height * ratio);
+  constrainPan();
+  paint();
+}
+new ResizeObserver(resize).observe(canvas);
+
+function setZoom(target, screenX = width / 2, screenY = height / 2, at) {
+  const s = scale();
+  if (!s) return;
+  const [x, y] = at || [(screenX - offsetX) / s, (screenY - offsetY) / s];
+  zoom = Math.max(1, Math.min(32, target));
+  offsetX = screenX - x * scale();
+  offsetY = screenY - y * scale();
+  constrainPan();
+  paint();
+}
+
+function choose(index, keepCoords = false) {
+  selected = index;
+  const box = frame.boxes[index];
+  el("focus").disabled = !box;
+  if (editable) {
+    el("boxes").replaceChildren(new Option("Chọn box", "-1"));
+    frame.boxes.forEach((item, i) => el("boxes").add(new Option(
+      item.label + " · " + (item.attributes.pid || "new") + " · " + (i + 1), i)));
+    el("boxes").value = String(index);
+    if (!keepCoords) coords.forEach((key, i) => el(key).value = box ? box.bounds[i] : "");
+    el("occluded").checked = box?.occluded === "1";
+    el("truncated").checked = box?.attributes.truncated === "true";
+    if (box) el("label").value = box.label;
+    el("remove").disabled = el("apply").disabled = !box;
+    el("undo").disabled = history.length === 0;
+  }
+  paint();
+}
+
+function qcComplete(row) {
+  return row.checked === "yes" && data.qc.errors.includes(row.error_type) &&
+    (row.error_type === "none" ? row.critical !== "yes" : Boolean(row.note.trim()));
+}
+function qcProgress() {
+  el("progress").textContent = data.qc.rows.filter(qcComplete).length + "/" + data.qc.rows.length + " ảnh đã rà đủ";
+}
+function show(index) {
+  frameIndex = Math.max(0, Math.min(data.images.length - 1, index));
+  el("frames").value = String(frameIndex);
+  frame = data.images[frameIndex];
+  canvas.style.aspectRatio = frame.width + " / " + frame.height;
+  zoom = 1;
+  drag = null;
+  image = new Image();
+  image.onload = () => paint();
+  image.onerror = () => el("message").textContent = "File ảnh chưa có, kiểm tra pack ở bước CP0.";
+  image.src = frame.src;
+  el("hover").textContent = "";
+  choose(-1);
+  resize();
+  if (!editable) {
+    const row = data.qc.rows[frameIndex];
+    el("checked").checked = row.checked === "yes";
+    el("errorType").value = row.error_type;
+    el("critical").value = row.critical === "yes" ? "yes" : "no";
+    el("note").value = row.note;
+    qcProgress();
+  }
+}
+
+function remember() {
+  history.push({frameIndex, selected, boxes: clone(frame.boxes)});
+  if (history.length > 50) history.shift();
+}
+function update(bounds, old, keepCoords = false) {
+  const [x, y, r, b] = bounds;
+  if (!bounds.every(Number.isFinite) || !(0 <= x && x < r && r <= frame.width &&
+      0 <= y && y < b && b <= frame.height)) {
+    el("message").textContent = "LỖI: box rỗng hoặc vượt biên.";
+    return;
+  }
+  const attributes = {...old?.attributes, truncated: String(el("truncated").checked)};
+  attributes.source = "fixed";
+  const box = {bounds, label: el("label").value, occluded: el("occluded").checked ? "1" : "0", attributes};
+  remember();
+  if (old) frame.boxes[selected] = box;
+  else frame.boxes.push(box);
+  choose(old ? selected : frame.boxes.length - 1, keepCoords);
+  saveDraft();
+}
+function remove() {
+  if (selected < 0) return;
+  remember();
+  frame.boxes.splice(selected, 1);
+  choose(-1);
+  saveDraft();
+}
+function undo() {
+  const state = history.pop();
+  if (!state) return;
+  data.images[state.frameIndex].boxes = state.boxes;
+  if (frameIndex !== state.frameIndex) show(state.frameIndex);
+  choose(state.selected);
+  saveDraft();
+}
+
+function screenPoint(event) {
+  const rect = canvas.getBoundingClientRect();
+  return [event.clientX - rect.left, event.clientY - rect.top];
+}
+function imagePoint([x, y]) {
+  const s = scale();
+  return [(x - offsetX) / s, (y - offsetY) / s];
+}
+function smallestBoxAt([x, y]) {
+  let smallest = Infinity, index = -1;
+  if (visible) frame.boxes.forEach(({bounds: [l, t, r, b]}, i) => {
+    const area = (r - l) * (b - t);
+    if (l <= x && x <= r && t <= y && y <= b && area < smallest) {
+      smallest = area;
+      index = i;
+    }
+  });
+  return index;
+}
+function dragBounds(start, [x, y]) {
+  const [ax, ay] = imagePoint(start);
+  const clamp = (value, max) => Math.max(0, Math.min(max, Math.round(value)));
+  return [clamp(Math.min(x, ax), frame.width), clamp(Math.min(y, ay), frame.height),
+          clamp(Math.max(x, ax), frame.width), clamp(Math.max(y, ay), frame.height)];
+}
+
+el("previous").onclick = () => show(frameIndex - 1);
+el("next").onclick = () => show(frameIndex + 1);
+el("frames").onchange = () => show(Number(el("frames").value));
+el("boxes").onchange = () => choose(Number(el("boxes").value));
+el("toggle").onclick = () => {
+  visible = !visible;
+  el("toggle").textContent = visible ? "Ẩn box" : "Hiện box";
+  el("toggle").setAttribute("aria-pressed", String(!visible));
+  el("hover").textContent = "";
+  paint();
+};
+el("zoomIn").onclick = () => setZoom(zoom * 1.25);
+el("zoomOut").onclick = () => setZoom(zoom / 1.25);
+el("fit").onclick = () => setZoom(1);
+el("focus").onclick = () => {
+  const [x, y, r, b] = frame.boxes[selected].bounds;
+  const targetScale = .8 * Math.min(width / (r - x), height / (b - y));
+  setZoom(zoom * targetScale / scale(), width / 2, height / 2, [(x + r) / 2, (y + b) / 2]);
+};
+el("pan").onclick = () => {
+  panMode = !panMode;
+  el("pan").setAttribute("aria-pressed", String(panMode));
+  canvas.classList.toggle("pan", panMode);
+};
+el("apply").onclick = () => update(coords.map(key => el(key).valueAsNumber), frame.boxes[selected]);
+el("remove").onclick = remove;
+el("undo").onclick = undo;
+["label", "occluded", "truncated"].forEach(key => el(key).onchange = () => {
+  const box = frame.boxes[selected];
+  if (box) update(box.bounds, box, true);
+});
+document.addEventListener("keydown", event => {
+  if (event.target.matches("input,textarea,select,[contenteditable]")) return;
+  if (event.key === "+" || event.key === "=") setZoom(zoom * 1.25);
+  else if (event.key === "-" || event.key === "−") setZoom(zoom / 1.25);
+  else if (editable && (event.key === "Delete" || event.key === "Backspace")) remove();
+  else if (editable && (event.ctrlKey || event.metaKey) && !event.shiftKey && event.key.toLowerCase() === "z") undo();
+  else return;
+  event.preventDefault();
+});
+canvas.addEventListener("wheel", event => {
+  event.preventDefault();
+  if (!drag && event.deltaY) setZoom(zoom * (event.deltaY < 0 ? 1.15 : 1 / 1.15), ...screenPoint(event));
+}, {passive: false});
+canvas.onpointerdown = event => {
+  if (drag || (event.button !== 0 && event.button !== 1)) return;
+  event.preventDefault();
+  canvas.focus({preventScroll: true});
+  drag = {id: event.pointerId, start: screenPoint(event), offsetX, offsetY,
+          pan: panMode || event.shiftKey || event.button === 1};
+  canvas.setPointerCapture(event.pointerId);
+};
+canvas.onpointermove = event => {
+  const point = screenPoint(event);
+  if (drag) {
+    if (drag.id !== event.pointerId) return;
+    if (drag.pan) {
+      offsetX = drag.offsetX + point[0] - drag.start[0];
+      offsetY = drag.offsetY + point[1] - drag.start[1];
+      constrainPan();
+      paint();
+    } else if (editable && Math.hypot(point[0] - drag.start[0], point[1] - drag.start[1]) >= 4) {
+      paint(dragBounds(drag.start, imagePoint(point)));
+    } else paint();
+    return;
+  }
+  const box = frame.boxes[smallestBoxAt(imagePoint(point))];
+  if (!box) {
+    el("hover").textContent = "";
+    return;
+  }
+  const [x, y, r, b] = box.bounds;
+  const fmt = value => Number(value.toFixed(2));
+  el("hover").textContent = box.label + " · x=" + fmt(x) + ", y=" + fmt(y) +
+    " · " + fmt(r - x) + " × " + fmt(b - y) + " px · x₂=" + fmt(r) + ", y₂=" + fmt(b);
+};
+canvas.onpointerleave = () => el("hover").textContent = "";
+canvas.onpointercancel = () => { drag = null; paint(); };
+canvas.onpointerup = event => {
+  if (!drag || drag.id !== event.pointerId) return;
+  const {start, pan} = drag;
+  drag = null;
+  const point = screenPoint(event), at = imagePoint(point);
+  const distance = Math.hypot(point[0] - start[0], point[1] - start[1]);
+  if (!pan && distance < 4) choose(smallestBoxAt(at));
+  else if (!pan && editable) {
+    const bounds = dragBounds(start, at);
+    if (bounds[0] < bounds[2] && bounds[1] < bounds[3]) {
+      choose(-1);
+      update(bounds);
+    } else paint();
+  } else paint();
+};
+
+if (!editable) {
+  const updateQC = () => {
+    Object.assign(data.qc.rows[frameIndex], {checked: el("checked").checked ? "yes" : "",
+      error_type: el("errorType").value, critical: el("critical").value, note: el("note").value});
+    qcProgress();
+    saveDraft();
+  };
+  ["checked", "errorType", "critical"].forEach(key => el(key).onchange = updateQC);
+  el("note").oninput = updateQC;
+}
+
+function download(contents, type, name) {
+  const url = URL.createObjectURL(new Blob([contents], {type}));
+  const link = document.createElement("a");
+  link.href = url;
+  link.download = name;
+  link.click();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+  dirty = false;
+}
+el("csv").onclick = () => {
+  const {fields, rows, filename} = data.qc;
+  const quote = value => '"' + value.replace(/"/g, '""') + '"';
+  const lines = rows.map(row => fields.map(key => quote(key === "critical" ? row[key] || "no" : row[key])).join(","));
+  download("\uFEFF" + [fields.join(","), ...lines].join("\n") + "\n", "text/csv;charset=utf-8", filename);
+};
+el("save").onclick = () => {
+  const doc = document.implementation.createDocument("", "annotations");
+  function add(parent, tag, attrs = {}, text = "") {
+    const node = parent.appendChild(doc.createElement(tag));
+    Object.entries(attrs).forEach(([key, value]) => node.setAttribute(key, value));
+    if (text) node.textContent = text;
+    return node;
+  }
+  const root = doc.documentElement;
+  add(root, "version", {}, "1.1");
+  add(add(add(root, "meta"), "task"), "name", {}, data.title);
+  data.images.forEach(({name, width, height, boxes}, id) => {
+    const img = add(root, "image", {name, width, height, id});
+    boxes.forEach(({label, occluded, bounds: [xtl, ytl, xbr, ybr], attributes}) => {
+      const box = add(img, "box", {label, occluded, xtl, ytl, xbr, ybr, z_order: 0});
+      Object.entries(attributes).forEach(([name, value]) => add(box, "attribute", {name}, value));
+    });
+  });
+  download(new XMLSerializer().serializeToString(doc) + "\n", "text/xml;charset=utf-8", data.task + ".xml");
+};
+window.addEventListener("beforeunload", event => {
+  if (dirty) { event.preventDefault(); event.returnValue = ""; }
+});
+show(0);
+if (restored) el("message").textContent = "Đã mở nháp trong trình duyệt.";
+</script>
+</html>

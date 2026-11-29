@@ -1,0 +1,11 @@
+CARLA 0.9.16 — asset attribution
+
+CARLA Simulator contributors, including the Computer Vision Center (CVC) at
+the Universitat Autònoma de Barcelona. Upstream release:
+https://github.com/carla-simulator/carla/tree/0.9.16
+
+The upstream README states: “CARLA specific assets are distributed under CC-BY License.”
+The README does not specify a CC BY version. CARLA-specific simulator code is
+MIT licensed. Unreal Engine 4 follows separate terms. The pack contains renders
+and derived annotations from CARLA, RGB re-encoded as PNG for the road tasks,
+and simulation data exported into the Day 17 coordinate and file conventions.

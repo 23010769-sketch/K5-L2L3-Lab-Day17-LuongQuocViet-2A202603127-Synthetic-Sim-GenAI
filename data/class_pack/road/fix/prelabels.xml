@@ -1,0 +1,268 @@
+<?xml version='1.0' encoding='utf-8'?>
+<annotations>
+  <version>1.1</version>
+  <meta>
+    <task>
+      <name>Day17-road-day17-01</name>
+      <id>0</id>
+      <size>12</size>
+      <mode>annotation</mode>
+      <start_frame>0</start_frame>
+      <stop_frame>11</stop_frame>
+      <labels>
+        <label>
+          <name>person</name>
+          <type>rectangle</type>
+          <attributes>
+            <attribute>
+              <name>truncated</name>
+              <input_type>checkbox</input_type>
+              <mutable>false</mutable>
+              <values>false</values>
+              <default_value>false</default_value>
+            </attribute>
+            <attribute>
+              <name>pid</name>
+              <input_type>text</input_type>
+              <mutable>false</mutable>
+              <values />
+              <default_value />
+            </attribute>
+            <attribute>
+              <name>source</name>
+              <input_type>select</input_type>
+              <mutable>false</mutable>
+              <values>auto
+fixed</values>
+              <default_value>auto</default_value>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>car</name>
+          <type>rectangle</type>
+          <attributes>
+            <attribute>
+              <name>truncated</name>
+              <input_type>checkbox</input_type>
+              <mutable>false</mutable>
+              <values>false</values>
+              <default_value>false</default_value>
+            </attribute>
+            <attribute>
+              <name>pid</name>
+              <input_type>text</input_type>
+              <mutable>false</mutable>
+              <values />
+              <default_value />
+            </attribute>
+            <attribute>
+              <name>source</name>
+              <input_type>select</input_type>
+              <mutable>false</mutable>
+              <values>auto
+fixed</values>
+              <default_value>auto</default_value>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>bus</name>
+          <type>rectangle</type>
+          <attributes>
+            <attribute>
+              <name>truncated</name>
+              <input_type>checkbox</input_type>
+              <mutable>false</mutable>
+              <values>false</values>
+              <default_value>false</default_value>
+            </attribute>
+            <attribute>
+              <name>pid</name>
+              <input_type>text</input_type>
+              <mutable>false</mutable>
+              <values />
+              <default_value />
+            </attribute>
+            <attribute>
+              <name>source</name>
+              <input_type>select</input_type>
+              <mutable>false</mutable>
+              <values>auto
+fixed</values>
+              <default_value>auto</default_value>
+            </attribute>
+          </attributes>
+        </label>
+      </labels>
+    </task>
+  </meta>
+  <image id="0" name="2b40aa38.png" width="960" height="540" />
+  <image id="1" name="2c5a9104.png" width="960" height="540">
+    <box label="bus" occluded="1" z_order="0" xtl="199" ytl="52" xbr="808" ybr="328">
+      <attribute name="pid">p0001</attribute>
+      <attribute name="source">auto</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="593" ytl="208" xbr="635" ybr="345">
+      <attribute name="pid">p0003</attribute>
+      <attribute name="source">auto</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="1" z_order="0" xtl="920" ytl="229" xbr="960" ybr="245">
+      <attribute name="pid">p0007</attribute>
+      <attribute name="source">auto</attribute>
+      <attribute name="truncated">true</attribute>
+    </box>
+  </image>
+  <image id="2" name="38b9e41b.png" width="960" height="540">
+    <box label="bus" occluded="1" z_order="0" xtl="157" ytl="72" xbr="791" ybr="323">
+      <attribute name="pid">p0001</attribute>
+      <attribute name="source">auto</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="681" ytl="208" xbr="731" ybr="348">
+      <attribute name="pid">p0003</attribute>
+      <attribute name="source">auto</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="3" name="3a6d81db.png" width="960" height="540">
+    <box label="bus" occluded="1" z_order="0" xtl="169" ytl="37" xbr="811" ybr="335">
+      <attribute name="pid">p0001</attribute>
+      <attribute name="source">auto</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="0" z_order="0" xtl="356" ytl="207" xbr="406" ybr="352">
+      <attribute name="pid">p0003</attribute>
+      <attribute name="source">auto</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="4" name="3f0ae57a.png" width="960" height="540">
+    <box label="bus" occluded="1" z_order="0" xtl="201" ytl="73" xbr="770" ybr="319">
+      <attribute name="pid">p0001</attribute>
+      <attribute name="source">auto</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="531" ytl="210" xbr="570" ybr="334">
+      <attribute name="pid">p0003</attribute>
+      <attribute name="source">auto</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="5" name="81f02a34.png" width="960" height="540">
+    <box label="bus" occluded="1" z_order="0" xtl="176" ytl="70" xbr="756" ybr="320">
+      <attribute name="pid">p0001</attribute>
+      <attribute name="source">auto</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="675" ytl="210" xbr="720" ybr="336">
+      <attribute name="pid">p0003</attribute>
+      <attribute name="source">auto</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="bus" occluded="1" z_order="0" xtl="811" ytl="230" xbr="898" ybr="254">
+      <attribute name="pid">p0006</attribute>
+      <attribute name="source">auto</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="1" z_order="0" xtl="39" ytl="230" xbr="126" ybr="253">
+      <attribute name="pid">p0007</attribute>
+      <attribute name="source">auto</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="6" name="951db843.png" width="960" height="540">
+    <box label="bus" occluded="1" z_order="0" xtl="119" ytl="25" xbr="957" ybr="374">
+      <attribute name="pid">p0001</attribute>
+      <attribute name="source">auto</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="284" ytl="210" xbr="329" ybr="336">
+      <attribute name="pid">p0003</attribute>
+      <attribute name="source">auto</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="1" z_order="0" xtl="212" ytl="230" xbr="250" ybr="244">
+      <attribute name="pid">p0007</attribute>
+      <attribute name="source">auto</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="7" name="a8810097.png" width="960" height="540">
+    <box label="bus" occluded="1" z_order="0" xtl="237" ytl="69" xbr="867" ybr="327">
+      <attribute name="pid">p0001</attribute>
+      <attribute name="source">auto</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="439" ytl="208" xbr="485" ybr="346">
+      <attribute name="pid">p0003</attribute>
+      <attribute name="source">auto</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="8" name="b89064de.png" width="960" height="540">
+    <box label="bus" occluded="1" z_order="0" xtl="41" ytl="20" xbr="904" ybr="378">
+      <attribute name="pid">p0001</attribute>
+      <attribute name="source">auto</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="430" ytl="209" xbr="474" ybr="342">
+      <attribute name="pid">p0003</attribute>
+      <attribute name="source">auto</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="9" name="e5bd7d95.png" width="960" height="540">
+    <box label="bus" occluded="1" z_order="0" xtl="170" ytl="75" xbr="768" ybr="320">
+      <attribute name="pid">p0001</attribute>
+      <attribute name="source">auto</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="625" ytl="209" xbr="662" ybr="338">
+      <attribute name="pid">p0003</attribute>
+      <attribute name="source">auto</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="car" occluded="1" z_order="0" xtl="734" ytl="230" xbr="782" ybr="248">
+      <attribute name="pid">p0007</attribute>
+      <attribute name="source">auto</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="10" name="eb5b0a8d.png" width="960" height="540">
+    <box label="bus" occluded="1" z_order="0" xtl="105" ytl="73" xbr="696" ybr="319">
+      <attribute name="pid">p0001</attribute>
+      <attribute name="source">auto</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="523" ytl="210" xbr="563" ybr="336">
+      <attribute name="pid">p0003</attribute>
+      <attribute name="source">auto</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="404" ytl="220" xbr="423" ybr="281">
+      <attribute name="pid">p0004</attribute>
+      <attribute name="source">auto</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+  <image id="11" name="fe61677b.png" width="960" height="540">
+    <box label="bus" occluded="1" z_order="0" xtl="149" ytl="43" xbr="806" ybr="334">
+      <attribute name="pid">p0001</attribute>
+      <attribute name="source">auto</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="619" ytl="207" xbr="660" ybr="353">
+      <attribute name="pid">p0003</attribute>
+      <attribute name="source">auto</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+    <box label="person" occluded="1" z_order="0" xtl="477" ytl="219" xbr="497" ybr="284">
+      <attribute name="pid">p0004</attribute>
+      <attribute name="source">auto</attribute>
+      <attribute name="truncated">false</attribute>
+    </box>
+  </image>
+</annotations>

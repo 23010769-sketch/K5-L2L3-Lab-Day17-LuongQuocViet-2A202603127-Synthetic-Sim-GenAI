@@ -1,0 +1,7 @@
+ref_resolution: [960, 540]
+road:
+  min_area_px2: null             # TODO(học viên) Điền hai ngưỡng theo GUIDE.
+  min_visible: null
+min_visible:
+  apply_to: [car, bus]
+overlap_review: "off"

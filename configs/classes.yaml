@@ -1,0 +1,5 @@
+road:
+  person: [person, pedestrian, rider]
+  car: [car, truck, van]
+  bus: [bus]
+ignore: [motorbike, motorcycle, bicycle, train, other, ignore]

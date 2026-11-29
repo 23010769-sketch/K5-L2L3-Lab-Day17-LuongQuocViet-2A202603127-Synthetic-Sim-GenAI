@@ -1,0 +1,3 @@
+rights_ref,item,terms
+CARLA,CARLA 0.9.16,CC BY for CARLA-specific assets (version not specified in the upstream README). See LICENSES/CARLA.txt.
+SD15,Stable Diffusion v1.5,CreativeML OpenRAIL-M governs the checkpoint. Use restrictions apply to outputs. See LICENSES/SD15.md.
