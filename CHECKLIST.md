@@ -2,11 +2,11 @@
 
 Bài cá nhân trên lớp · **13:30–17:30, 01/12/2026** · **100 điểm**. Chạy lệnh tại thư mục gốc repo với venv Python 3.12. Xem chi tiết từng bước trong [GUIDE.md](GUIDE.md).
 
-URL repo lớp được đăng trên [LMS VinUni](https://aithucchien.vinuni.edu.vn). Trong lệnh clone, thay cả phần `<URL repo lớp trên LMS>`, gồm cả dấu `<` và `>`, bằng URL HTTPS đã đăng. Nếu đã tạo repo riêng tư từ template, dùng URL HTTPS của repo đó.
+URL repo lớp được đăng trên [LMS VinUni](https://aithucchien.vinuni.edu.vn). URL repo lớp: https://github.com/VinUni-AI20k/K5-L2L3-Lab-Day17-Synthetic-Sim-GenAI.git. Nếu đã tạo repo riêng tư từ template, dùng URL HTTPS của repo đó.
 
 Trong khung 14:25–15:05, nên làm T4 và T4b từ 14:25–14:45, rồi làm T5 từ 14:45–15:05. Chuyển phần còn thiếu sang 16:55–17:15.
 
-- [ ] **13:30–13:45 · Cài đặt, T1 (4 điểm).** Chạy `git clone <URL repo lớp trên LMS> day17` nếu chưa clone. Vào repo, tạo venv và chạy `python -m pip install -r requirements.txt`. Chạy `python scripts/doctor.py`, `python -m simkit data` và `python -m simkit templates`. Điền `submission/T1_when_synthetic.md`.
+- [ ] **13:30–13:45 · Cài đặt, T1 (4 điểm).** Chạy `git clone https://github.com/VinUni-AI20k/K5-L2L3-Lab-Day17-Synthetic-Sim-GenAI.git day17` nếu chưa clone. Vào repo, tạo venv và chạy `python -m pip install -r requirements.txt`. Chạy `python scripts/doctor.py`, `python -m simkit data` và `python -m simkit templates`. Điền `submission/T1_when_synthetic.md`.
 - [ ] **13:45–14:25 · T2 (8), T3 (7).** Điền `scenarios/S-02.yaml`, chạy `python -m simkit check-card`, `python -m simkit compare-card --route cached` và `python -m simkit preview`. Ghi đối chiếu vào `submission/T3_param_check.md`.
 - [ ] **14:25–15:05 · T4 (11), T4b (4).** Điền `submission/T4_predict.md` và `configs/filter.yaml`. `python -m simkit filter` ghi COCO và log trong `labels/`. Dùng `python -m simkit kitti` và `out/kitti/report.json` để điền `kitti_check/T4b_answers.md`.
 - [ ] **14:25–15:05 · T5 (18).** Dùng `python -m simkit gallery road`. Chỉ dùng CVAT nếu có đủ thông tin trên LMS. Tải XML hoặc ZIP rồi chạy `python -m simkit normalize road "đường/dẫn/road.xml"` với đường dẫn tệp đã tải để có `cvat/road_fix.xml`.

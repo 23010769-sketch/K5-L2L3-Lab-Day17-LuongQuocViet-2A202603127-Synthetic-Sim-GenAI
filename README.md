@@ -23,7 +23,7 @@ Cài Python 3.12 và Git trước giờ học. Cần Internet để tải bộ c
 
 URL repo lớp được đăng trên [LMS VinUni](https://aithucchien.vinuni.edu.vn) trước giờ học. Có thể tạo và clone repo riêng tư trước theo [SUBMISSION.md](SUBMISSION.md).
 
-Trong lệnh clone bên dưới, thay cả phần `https://github.com/VinUni-AI20k/K5-L2L3-Lab-Day17-Synthetic-Sim-GenAI.git`, gồm cả dấu `<` và `>`, bằng URL HTTPS đã đăng. Nếu đã tạo repo riêng tư từ template, dùng URL HTTPS của repo riêng tư của học viên. Nếu đã clone, mở thư mục đó và bỏ qua lệnh clone. Chạy các lệnh làm bài tại thư mục có `requirements.txt`.
+Lệnh clone bên dưới dùng URL của repo lớp. Nếu đã tạo repo riêng tư từ template, dùng URL HTTPS của repo riêng tư của học viên. Nếu đã clone, mở thư mục đó và bỏ qua lệnh clone. Chạy các lệnh làm bài tại thư mục có `requirements.txt`.
 
 ### Windows PowerShell
 

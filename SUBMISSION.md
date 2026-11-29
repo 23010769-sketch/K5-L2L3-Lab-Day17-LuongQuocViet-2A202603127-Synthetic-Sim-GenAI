@@ -13,10 +13,10 @@ git clone <URL repo riêng tư của học viên> day17
 cd day17
 ```
 
-**Nếu đã clone repo lớp hoặc không có nút Use this template.** Nếu chưa clone, dùng lệnh bên dưới. Thay cả phần `<URL repo lớp trên LMS>`, gồm cả dấu `<` và `>`, bằng URL HTTPS trên LMS.
+**Nếu đã clone repo lớp hoặc không có nút Use this template.** Nếu chưa clone, dùng lệnh bên dưới.
 
 ```sh
-git clone <URL repo lớp trên LMS> day17
+git clone https://github.com/VinUni-AI20k/K5-L2L3-Lab-Day17-Synthetic-Sim-GenAI.git day17
 cd day17
 ```
 
