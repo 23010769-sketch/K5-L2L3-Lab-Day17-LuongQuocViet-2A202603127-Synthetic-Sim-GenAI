@@ -7,7 +7,7 @@
 - [ ] Đọc `SCENARIO.md`
 
 ## Phần 1 · CARLA (50 điểm)
-- [ ] Đủ 30 ảnh, mỗi ảnh có **Hiện trạng** và **Cần cải thiện kịch bản**
+- [ ] Đủ 30 ảnh, mỗi ảnh có **Hiện trạng**, **Nhận xét nhãn** và **Cần cải thiện kịch bản**
 - [ ] Nhận xét riêng theo từng ảnh, có đối chiếu với kịch bản S-01
 - [ ] Tổng kết cả lô: 3 vấn đề lặp lại, tình huống còn thiếu, đề xuất lần chạy sau
 

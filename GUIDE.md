@@ -27,9 +27,10 @@
 
 ## 1. Review 30 ảnh CARLA
 
-Mở `report/carla_review.md` trong VS Code (Preview để thấy ảnh). Mỗi ảnh điền hai dòng:
+Mở `report/carla_review.md` trong VS Code (Preview để thấy ảnh). Mỗi ảnh có kèm ảnh vẽ nhãn (xem [các loại nhãn](labels_carla/README.md)) và điền ba dòng:
 
 - **Hiện trạng:** ánh sáng, thời tiết, vật thể thấy được, che khuất, chỗ trông không thật, và so với kịch bản S-01 đúng hay sai.
+- **Nhận xét nhãn:** box và mask có sát vật không, vật nào quá nhỏ hoặc bị che nhiều (visibility thấp) nên giữ hay lọc, có vật nào thấy mà thiếu nhãn.
 - **Cần cải thiện kịch bản:** tham số nào nên đổi và đổi thành gì.
 
 Nên viết cụ thể theo từng ảnh, không chép một câu cho cả lô.

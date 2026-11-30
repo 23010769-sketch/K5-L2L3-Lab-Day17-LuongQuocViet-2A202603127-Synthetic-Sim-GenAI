@@ -9,6 +9,7 @@ Bạn nhận một lô ảnh sinh bằng CARLA theo kịch bản "người băng
 | [SCENARIO.md](SCENARIO.md) | Kịch bản sinh dữ liệu CARLA và ảnh AI |
 | [GUIDE.md](GUIDE.md) | Hướng dẫn từng bước |
 | [CHECKLIST.md](CHECKLIST.md) | Việc cần xong trước khi nộp |
+| [labels_carla/](labels_carla/README.md) | Các loại nhãn của 30 ảnh CARLA |
 
 ## Nộp
 
@@ -22,7 +23,7 @@ Bạn nhận một lô ảnh sinh bằng CARLA theo kịch bản "người băng
 
 | Mục | Điểm |
 |---|---:|
-| Nhận xét từng ảnh CARLA, cụ thể, đúng với ảnh | 35 |
+| Nhận xét từng ảnh CARLA và nhãn, cụ thể, đúng với ảnh | 35 |
 | Tổng kết lô và đề xuất kịch bản | 15 |
 | 20–30 ảnh AI, đủ 5 nhóm kịch bản | 15 |
 | Box đủ, đúng lớp, sát vật | 25 |

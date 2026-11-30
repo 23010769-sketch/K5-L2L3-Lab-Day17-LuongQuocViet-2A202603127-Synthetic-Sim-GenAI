@@ -1,0 +1,4173 @@
+{
+ "0043cbf5.png": [
+  {
+   "instance_id": 1,
+   "class": "bus",
+   "bbox_xywh": [
+    224,
+    73,
+    579,
+    242
+   ],
+   "visible_pixels": 108968,
+   "visibility": 0.986
+  },
+  {
+   "instance_id": 2,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 3,
+   "class": "person",
+   "bbox_xywh": [
+    528,
+    208,
+    42,
+    128
+   ],
+   "visible_pixels": 2658,
+   "visibility": 1.0
+  },
+  {
+   "instance_id": 4,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 5,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 6,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 7,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 8,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 9,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 10,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 11,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 12,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 13,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 14,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 15,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 16,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  }
+ ],
+ "097fbf54.png": [
+  {
+   "instance_id": 1,
+   "class": "bus",
+   "bbox_xywh": [
+    96,
+    52,
+    659,
+    271
+   ],
+   "visible_pixels": 135233,
+   "visibility": 0.938
+  },
+  {
+   "instance_id": 2,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 3,
+   "class": "person",
+   "bbox_xywh": [
+    620,
+    207,
+    48,
+    145
+   ],
+   "visible_pixels": 3539,
+   "visibility": 1.0
+  },
+  {
+   "instance_id": 4,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 5,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 6,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 7,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 8,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 9,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 10,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 11,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 12,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 13,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 14,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 15,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 16,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 17,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 18,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 19,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 20,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 21,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 22,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 23,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 24,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 25,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 26,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 27,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 28,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 29,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 30,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 31,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 32,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 33,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 34,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 35,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 36,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 37,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 38,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 39,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 40,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 41,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  }
+ ],
+ "1351ff43.png": [
+  {
+   "instance_id": 1,
+   "class": "bus",
+   "bbox_xywh": [
+    133,
+    75,
+    569,
+    240
+   ],
+   "visible_pixels": 106476,
+   "visibility": 0.987
+  },
+  {
+   "instance_id": 2,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 3,
+   "class": "person",
+   "bbox_xywh": [
+    394,
+    210,
+    40,
+    120
+   ],
+   "visible_pixels": 2283,
+   "visibility": 0.999
+  },
+  {
+   "instance_id": 4,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 5,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 6,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 7,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  }
+ ],
+ "1ec8b76a.png": [
+  {
+   "instance_id": 1,
+   "class": "bus",
+   "bbox_xywh": [
+    175,
+    86,
+    533,
+    230
+   ],
+   "visible_pixels": 95216,
+   "visibility": 0.926
+  },
+  {
+   "instance_id": 2,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 3,
+   "class": "person",
+   "bbox_xywh": [
+    264,
+    200,
+    44,
+    123
+   ],
+   "visible_pixels": 2560,
+   "visibility": 1
+  },
+  {
+   "instance_id": 4,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 5,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 6,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 7,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 8,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 9,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 10,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 11,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 12,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 13,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 14,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 15,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 16,
+   "class": "car",
+   "bbox_xywh": [
+    774,
+    227,
+    129,
+    39
+   ],
+   "visible_pixels": 3487,
+   "visibility": 1.0
+  },
+  {
+   "instance_id": 17,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 18,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 19,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 20,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 21,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 22,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 23,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 24,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 25,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 26,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 27,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 28,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 29,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 30,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 31,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 32,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 33,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 34,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 35,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 36,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 37,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  }
+ ],
+ "2b359456.png": [
+  {
+   "instance_id": 1,
+   "class": "bus",
+   "bbox_xywh": [
+    20,
+    25,
+    713,
+    316
+   ],
+   "visible_pixels": 168268,
+   "visibility": 0.987
+  },
+  {
+   "instance_id": 2,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 3,
+   "class": "person",
+   "bbox_xywh": [
+    409,
+    205,
+    46,
+    156
+   ],
+   "visible_pixels": 3832,
+   "visibility": 0.999
+  },
+  {
+   "instance_id": 4,
+   "class": "car",
+   "bbox_xywh": [
+    444,
+    295,
+    77,
+    5
+   ],
+   "visible_pixels": 55,
+   "visibility": 0.012
+  },
+  {
+   "instance_id": 5,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 6,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 7,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 8,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 9,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 10,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 11,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 12,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  }
+ ],
+ "316d1bd3.png": [
+  {
+   "instance_id": 1,
+   "class": "bus",
+   "bbox_xywh": [
+    180,
+    69,
+    628,
+    255
+   ],
+   "visible_pixels": 127968,
+   "visibility": 0.985
+  },
+  {
+   "instance_id": 2,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 3,
+   "class": "person",
+   "bbox_xywh": [
+    560,
+    208,
+    44,
+    138
+   ],
+   "visible_pixels": 3108,
+   "visibility": 1
+  },
+  {
+   "instance_id": 4,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 5,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 6,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 7,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 8,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 9,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 10,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 11,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 12,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  }
+ ],
+ "3c3a5540.png": [
+  {
+   "instance_id": 1,
+   "class": "bus",
+   "bbox_xywh": [
+    265,
+    88,
+    554,
+    228
+   ],
+   "visible_pixels": 98545,
+   "visibility": 0.986
+  },
+  {
+   "instance_id": 2,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 3,
+   "class": "person",
+   "bbox_xywh": [
+    500,
+    211,
+    38,
+    119
+   ],
+   "visible_pixels": 2244,
+   "visibility": 1
+  },
+  {
+   "instance_id": 4,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 5,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 6,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 7,
+   "class": "car",
+   "bbox_xywh": [
+    428,
+    283,
+    82,
+    18
+   ],
+   "visible_pixels": 885,
+   "visibility": 0.183
+  },
+  {
+   "instance_id": 8,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 9,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 10,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 11,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 12,
+   "class": "car",
+   "bbox_xywh": [
+    0,
+    233,
+    207,
+    71
+   ],
+   "visible_pixels": 10193,
+   "visibility": 0.935
+  },
+  {
+   "instance_id": 13,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 14,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  }
+ ],
+ "40394169.png": [
+  {
+   "instance_id": 1,
+   "class": "bus",
+   "bbox_xywh": [
+    190,
+    68,
+    606,
+    260
+   ],
+   "visible_pixels": 120699,
+   "visibility": 0.986
+  },
+  {
+   "instance_id": 2,
+   "class": "car",
+   "bbox_xywh": [
+    240,
+    286,
+    38,
+    9
+   ],
+   "visible_pixels": 185,
+   "visibility": 0.031
+  },
+  {
+   "instance_id": 3,
+   "class": "person",
+   "bbox_xywh": [
+    272,
+    208,
+    49,
+    138
+   ],
+   "visible_pixels": 3186,
+   "visibility": 1
+  },
+  {
+   "instance_id": 4,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 5,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 6,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 7,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 8,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 9,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 10,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 11,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 12,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 13,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 14,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 15,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 16,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 17,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 18,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 19,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 20,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 21,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  }
+ ],
+ "4cdef839.png": [
+  {
+   "instance_id": 1,
+   "class": "bus",
+   "bbox_xywh": [
+    107,
+    52,
+    614,
+    275
+   ],
+   "visible_pixels": 126924,
+   "visibility": 0.988
+  },
+  {
+   "instance_id": 2,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 3,
+   "class": "person",
+   "bbox_xywh": [
+    506,
+    209,
+    43,
+    133
+   ],
+   "visible_pixels": 2795,
+   "visibility": 1
+  },
+  {
+   "instance_id": 4,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 5,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 6,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 7,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 8,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  }
+ ],
+ "506e3c94.png": [
+  {
+   "instance_id": 1,
+   "class": "bus",
+   "bbox_xywh": [
+    122,
+    67,
+    604,
+    255
+   ],
+   "visible_pixels": 119413,
+   "visibility": 0.98
+  },
+  {
+   "instance_id": 2,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 3,
+   "class": "person",
+   "bbox_xywh": [
+    318,
+    210,
+    45,
+    129
+   ],
+   "visible_pixels": 2767,
+   "visibility": 1.0
+  },
+  {
+   "instance_id": 4,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 5,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  }
+ ],
+ "5b7d2bfe.png": [
+  {
+   "instance_id": 1,
+   "class": "bus",
+   "bbox_xywh": [
+    157,
+    78,
+    544,
+    239
+   ],
+   "visible_pixels": 100081,
+   "visibility": 0.989
+  },
+  {
+   "instance_id": 2,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 3,
+   "class": "person",
+   "bbox_xywh": [
+    479,
+    212,
+    38,
+    115
+   ],
+   "visible_pixels": 2112,
+   "visibility": 1
+  }
+ ],
+ "6274601d.png": [
+  {
+   "instance_id": 1,
+   "class": "bus",
+   "bbox_xywh": [
+    46,
+    32,
+    680,
+    302
+   ],
+   "visible_pixels": 152091,
+   "visibility": 0.978
+  },
+  {
+   "instance_id": 2,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 3,
+   "class": "person",
+   "bbox_xywh": [
+    242,
+    204,
+    52,
+    146
+   ],
+   "visible_pixels": 3732,
+   "visibility": 1.0
+  },
+  {
+   "instance_id": 4,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 5,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 6,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 7,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 8,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 9,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 10,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 11,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 12,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 13,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 14,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 15,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 16,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 17,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 18,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 19,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 20,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 21,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 22,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 23,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 24,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 25,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 26,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 27,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 28,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 29,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 30,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 31,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 32,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 33,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 34,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 35,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 36,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  }
+ ],
+ "659549ba.png": [
+  {
+   "instance_id": 1,
+   "class": "bus",
+   "bbox_xywh": [
+    242,
+    94,
+    533,
+    216
+   ],
+   "visible_pixels": 93223,
+   "visibility": 0.989
+  },
+  {
+   "instance_id": 2,
+   "class": "car",
+   "bbox_xywh": [
+    256,
+    284,
+    80,
+    6
+   ],
+   "visible_pixels": 144,
+   "visibility": 0.028
+  },
+  {
+   "instance_id": 3,
+   "class": "person",
+   "bbox_xywh": [
+    513,
+    221,
+    36,
+    113
+   ],
+   "visible_pixels": 2009,
+   "visibility": 1
+  },
+  {
+   "instance_id": 4,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 5,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 6,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 7,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 8,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 9,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 10,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 11,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 12,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 13,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 14,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 15,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 16,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 17,
+   "class": "car",
+   "bbox_xywh": [
+    222,
+    235,
+    23,
+    29
+   ],
+   "visible_pixels": 410,
+   "visibility": 0.265
+  },
+  {
+   "instance_id": 18,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 19,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 20,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 21,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 22,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 23,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 24,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 25,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 26,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 27,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 28,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  }
+ ],
+ "6b3f55f3.png": [
+  {
+   "instance_id": 1,
+   "class": "bus",
+   "bbox_xywh": [
+    130,
+    66,
+    615,
+    263
+   ],
+   "visible_pixels": 125734,
+   "visibility": 0.987
+  },
+  {
+   "instance_id": 2,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 3,
+   "class": "person",
+   "bbox_xywh": [
+    354,
+    208,
+    48,
+    140
+   ],
+   "visible_pixels": 3158,
+   "visibility": 1.0
+  },
+  {
+   "instance_id": 4,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 5,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 6,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 7,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 8,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 9,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 10,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 11,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 12,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 13,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 14,
+   "class": "car",
+   "bbox_xywh": [
+    779,
+    227,
+    181,
+    59
+   ],
+   "visible_pixels": 7546,
+   "visibility": 0.968
+  },
+  {
+   "instance_id": 15,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 16,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 17,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 18,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 19,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 20,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 21,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 22,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 23,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 24,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 25,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 26,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 27,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 28,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 29,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 30,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 31,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 32,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 33,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  }
+ ],
+ "72f550e0.png": [
+  {
+   "instance_id": 1,
+   "class": "bus",
+   "bbox_xywh": [
+    175,
+    86,
+    564,
+    230
+   ],
+   "visible_pixels": 103741,
+   "visibility": 0.981
+  },
+  {
+   "instance_id": 2,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 3,
+   "class": "person",
+   "bbox_xywh": [
+    650,
+    211,
+    38,
+    122
+   ],
+   "visible_pixels": 2634,
+   "visibility": 0.999
+  },
+  {
+   "instance_id": 4,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 5,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 6,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 7,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 8,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 9,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 10,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 11,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 12,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 13,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 14,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 15,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 16,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 17,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 18,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 19,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 20,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 21,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 22,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 23,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 24,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 25,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 26,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 27,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 28,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 29,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 30,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 31,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 32,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 33,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 34,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 35,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 36,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 37,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 38,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 39,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 40,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 41,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 42,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 43,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  }
+ ],
+ "8a6f0943.png": [
+  {
+   "instance_id": 1,
+   "class": "bus",
+   "bbox_xywh": [
+    142,
+    61,
+    629,
+    271
+   ],
+   "visible_pixels": 130186,
+   "visibility": 0.978
+  },
+  {
+   "instance_id": 2,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 3,
+   "class": "person",
+   "bbox_xywh": [
+    604,
+    207,
+    48,
+    145
+   ],
+   "visible_pixels": 3527,
+   "visibility": 0.999
+  },
+  {
+   "instance_id": 4,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 5,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 6,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 7,
+   "class": "person",
+   "bbox_xywh": [
+    759,
+    187,
+    53,
+    187
+   ],
+   "visible_pixels": 6239,
+   "visibility": 1
+  }
+ ],
+ "8ebd5b5d.png": [
+  {
+   "instance_id": 1,
+   "class": "bus",
+   "bbox_xywh": [
+    139,
+    39,
+    656,
+    298
+   ],
+   "visible_pixels": 146908,
+   "visibility": 0.984
+  },
+  {
+   "instance_id": 2,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 3,
+   "class": "person",
+   "bbox_xywh": [
+    278,
+    206,
+    53,
+    148
+   ],
+   "visible_pixels": 3696,
+   "visibility": 1.0
+  }
+ ],
+ "96ed17c4.png": [
+  {
+   "instance_id": 1,
+   "class": "bus",
+   "bbox_xywh": [
+    102,
+    46,
+    726,
+    292
+   ],
+   "visible_pixels": 169351,
+   "visibility": 0.986
+  },
+  {
+   "instance_id": 2,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 3,
+   "class": "person",
+   "bbox_xywh": [
+    530,
+    205,
+    52,
+    163
+   ],
+   "visible_pixels": 4290,
+   "visibility": 1.0
+  },
+  {
+   "instance_id": 4,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 5,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 6,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 7,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 8,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 9,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 10,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 11,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 12,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 13,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 14,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 15,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 16,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 17,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 18,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 19,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 20,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 21,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 22,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 23,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 24,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 25,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 26,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 27,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 28,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  }
+ ],
+ "9aa52ae6.png": [
+  {
+   "instance_id": 1,
+   "class": "bus",
+   "bbox_xywh": [
+    215,
+    80,
+    582,
+    237
+   ],
+   "visible_pixels": 110892,
+   "visibility": 0.988
+  },
+  {
+   "instance_id": 2,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 3,
+   "class": "person",
+   "bbox_xywh": [
+    501,
+    210,
+    27,
+    126
+   ],
+   "visible_pixels": 2306,
+   "visibility": 1
+  },
+  {
+   "instance_id": 4,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 5,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 6,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  }
+ ],
+ "a126bc19.png": [
+  {
+   "instance_id": 1,
+   "class": "bus",
+   "bbox_xywh": [
+    150,
+    63,
+    594,
+    258
+   ],
+   "visible_pixels": 117332,
+   "visibility": 0.986
+  },
+  {
+   "instance_id": 2,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 3,
+   "class": "person",
+   "bbox_xywh": [
+    583,
+    209,
+    41,
+    128
+   ],
+   "visible_pixels": 2689,
+   "visibility": 1.0
+  },
+  {
+   "instance_id": 4,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 5,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 6,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 7,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 8,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 9,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 10,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 11,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 12,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 13,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 14,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 15,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 16,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  }
+ ],
+ "a3cc7d29.png": [
+  {
+   "instance_id": 1,
+   "class": "bus",
+   "bbox_xywh": [
+    161,
+    60,
+    687,
+    271
+   ],
+   "visible_pixels": 150880,
+   "visibility": 0.985
+  },
+  {
+   "instance_id": 2,
+   "class": "car",
+   "bbox_xywh": [
+    307,
+    294,
+    6,
+    2
+   ],
+   "visible_pixels": 9,
+   "visibility": 0.001
+  },
+  {
+   "instance_id": 3,
+   "class": "person",
+   "bbox_xywh": [
+    255,
+    206,
+    54,
+    154
+   ],
+   "visible_pixels": 4073,
+   "visibility": 1.0
+  },
+  {
+   "instance_id": 4,
+   "class": "car",
+   "bbox_xywh": [
+    49,
+    234,
+    129,
+    77
+   ],
+   "visible_pixels": 6502,
+   "visibility": 0.58
+  },
+  {
+   "instance_id": 5,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  }
+ ],
+ "aa16401a.png": [
+  {
+   "instance_id": 1,
+   "class": "bus",
+   "bbox_xywh": [
+    230,
+    74,
+    552,
+    249
+   ],
+   "visible_pixels": 108245,
+   "visibility": 0.862
+  },
+  {
+   "instance_id": 2,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 3,
+   "class": "person",
+   "bbox_xywh": [
+    574,
+    208,
+    44,
+    137
+   ],
+   "visible_pixels": 3063,
+   "visibility": 1
+  },
+  {
+   "instance_id": 4,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 5,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 6,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 7,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 8,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 9,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 10,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 11,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 12,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 13,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 14,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 15,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 16,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 17,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 18,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 19,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 20,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 21,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  }
+ ],
+ "b5167bd2.png": [
+  {
+   "instance_id": 1,
+   "class": "bus",
+   "bbox_xywh": [
+    159,
+    51,
+    683,
+    282
+   ],
+   "visible_pixels": 151530,
+   "visibility": 0.984
+  },
+  {
+   "instance_id": 2,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 3,
+   "class": "person",
+   "bbox_xywh": [
+    485,
+    206,
+    49,
+    153
+   ],
+   "visible_pixels": 3693,
+   "visibility": 1
+  }
+ ],
+ "ba18d40f.png": [
+  {
+   "instance_id": 1,
+   "class": "bus",
+   "bbox_xywh": [
+    109,
+    59,
+    628,
+    274
+   ],
+   "visible_pixels": 89018,
+   "visibility": 0.66
+  },
+  {
+   "instance_id": 2,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 3,
+   "class": "person",
+   "bbox_xywh": [
+    304,
+    207,
+    53,
+    150
+   ],
+   "visible_pixels": 3769,
+   "visibility": 1.0
+  }
+ ],
+ "cac46a37.png": [
+  {
+   "instance_id": 1,
+   "class": "bus",
+   "bbox_xywh": [
+    145,
+    69,
+    547,
+    248
+   ],
+   "visible_pixels": 101866,
+   "visibility": 0.987
+  },
+  {
+   "instance_id": 2,
+   "class": "car",
+   "bbox_xywh": [
+    294,
+    283,
+    3,
+    3
+   ],
+   "visible_pixels": 7,
+   "visibility": 0.002
+  },
+  {
+   "instance_id": 3,
+   "class": "person",
+   "bbox_xywh": [
+    538,
+    211,
+    33,
+    117
+   ],
+   "visible_pixels": 2154,
+   "visibility": 1.0
+  },
+  {
+   "instance_id": 4,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 5,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 6,
+   "class": "car",
+   "bbox_xywh": [
+    664,
+    235,
+    57,
+    36
+   ],
+   "visible_pixels": 1334,
+   "visibility": 0.457
+  },
+  {
+   "instance_id": 7,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 8,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 9,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 10,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 11,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 12,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 13,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 14,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 15,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 16,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 17,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  }
+ ],
+ "d5f2d73a.png": [
+  {
+   "instance_id": 1,
+   "class": "bus",
+   "bbox_xywh": [
+    211,
+    52,
+    654,
+    279
+   ],
+   "visible_pixels": 141476,
+   "visibility": 0.987
+  },
+  {
+   "instance_id": 2,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 3,
+   "class": "person",
+   "bbox_xywh": [
+    482,
+    209,
+    48,
+    146
+   ],
+   "visible_pixels": 3364,
+   "visibility": 1.0
+  },
+  {
+   "instance_id": 4,
+   "class": "car",
+   "bbox_xywh": [
+    113,
+    230,
+    9,
+    4
+   ],
+   "visible_pixels": 27,
+   "visibility": 1
+  },
+  {
+   "instance_id": 5,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 6,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 7,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  }
+ ],
+ "dc597ecd.png": [
+  {
+   "instance_id": 1,
+   "class": "bus",
+   "bbox_xywh": [
+    342,
+    78,
+    492,
+    243
+   ],
+   "visible_pixels": 93615,
+   "visibility": 0.797
+  },
+  {
+   "instance_id": 2,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 3,
+   "class": "person",
+   "bbox_xywh": [
+    383,
+    209,
+    29,
+    131
+   ],
+   "visible_pixels": 2601,
+   "visibility": 1
+  },
+  {
+   "instance_id": 4,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 5,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 6,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 7,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 8,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 9,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 10,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 11,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 12,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 13,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 14,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  }
+ ],
+ "e04b23dc.png": [
+  {
+   "instance_id": 1,
+   "class": "bus",
+   "bbox_xywh": [
+    97,
+    61,
+    670,
+    274
+   ],
+   "visible_pixels": 145724,
+   "visibility": 0.98
+  },
+  {
+   "instance_id": 2,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 3,
+   "class": "person",
+   "bbox_xywh": [
+    665,
+    206,
+    53,
+    152
+   ],
+   "visible_pixels": 4030,
+   "visibility": 1.0
+  },
+  {
+   "instance_id": 4,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 5,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 6,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 7,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 8,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 9,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 10,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 11,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 12,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 13,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 14,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 15,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 16,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 17,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 18,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 19,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 20,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 21,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 22,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 23,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 24,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 25,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 26,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 27,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 28,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 29,
+   "class": "person",
+   "bbox_xywh": [
+    904,
+    207,
+    40,
+    92
+   ],
+   "visible_pixels": 2046,
+   "visibility": 0.999
+  },
+  {
+   "instance_id": 30,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 31,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 32,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 33,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 34,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 35,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 36,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 37,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 38,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  }
+ ],
+ "e2d4c819.png": [
+  {
+   "instance_id": 1,
+   "class": "bus",
+   "bbox_xywh": [
+    227,
+    75,
+    598,
+    245
+   ],
+   "visible_pixels": 116387,
+   "visibility": 0.982
+  },
+  {
+   "instance_id": 2,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 3,
+   "class": "person",
+   "bbox_xywh": [
+    404,
+    209,
+    40,
+    131
+   ],
+   "visible_pixels": 2716,
+   "visibility": 1.0
+  },
+  {
+   "instance_id": 4,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 5,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 6,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 7,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 8,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 9,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 10,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 11,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 12,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  }
+ ],
+ "f49a4e3a.png": [
+  {
+   "instance_id": 1,
+   "class": "bus",
+   "bbox_xywh": [
+    275,
+    89,
+    539,
+    226
+   ],
+   "visible_pixels": 93771,
+   "visibility": 0.985
+  },
+  {
+   "instance_id": 2,
+   "class": "car",
+   "bbox_xywh": [
+    295,
+    278,
+    81,
+    11
+   ],
+   "visible_pixels": 428,
+   "visibility": 0.094
+  },
+  {
+   "instance_id": 3,
+   "class": "person",
+   "bbox_xywh": [
+    599,
+    211,
+    38,
+    117
+   ],
+   "visible_pixels": 2247,
+   "visibility": 1
+  },
+  {
+   "instance_id": 4,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 5,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 6,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 7,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 8,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 9,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 10,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 11,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 12,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 13,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 14,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 15,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 16,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 17,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 18,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 19,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 20,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 21,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 22,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 23,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 24,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 25,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 26,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 27,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 28,
+   "class": "car",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 29,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 30,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 31,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 32,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 33,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 34,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 35,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 36,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  },
+  {
+   "instance_id": 37,
+   "class": "person",
+   "bbox_xywh": null,
+   "visible_pixels": 0,
+   "visibility": 0.0
+  }
+ ]
+}
