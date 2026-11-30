@@ -1,6 +1,6 @@
 # Report review lô ảnh CARLA
 
-Mỗi ảnh điền 2 dòng. Cuối file viết tổng kết cho cả lô.
+Kịch bản của lô: xem [SCENARIO.md](../SCENARIO.md). Mỗi ảnh điền 2 dòng. Cuối file viết tổng kết cho cả lô.
 
 ## 01. 0043cbf5.png
 
