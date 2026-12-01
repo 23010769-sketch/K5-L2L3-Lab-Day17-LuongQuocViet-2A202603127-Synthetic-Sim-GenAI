@@ -1,0 +1,67 @@
+{
+  "scope": "Local lab artifacts; GitHub push/public status and LMS submission not verified",
+  "carla_images_reviewed": 30,
+  "carla_completed_fields": 90,
+  "carla_masks_consistent": true,
+  "ai_images": 20,
+  "ai_groups": {
+    "g1": 4,
+    "g2": 4,
+    "g3": 4,
+    "g4": 4,
+    "g5": 4
+  },
+  "ai_box_counts": {
+    "bus": 11,
+    "car": 45,
+    "person": 41
+  },
+  "ai_total_boxes": 97,
+  "ai_input_candidates": 40,
+  "ai_kept": 20,
+  "ai_excluded": 20,
+  "xml_exact_file_list": true,
+  "xml_bounds_and_classes_valid": true,
+  "image_hashes_valid": true,
+  "report_local_links_valid": true,
+  "notebooks_python_syntax_valid": true,
+  "python_version": "3.13.17",
+  "carla_detailed_audit": {
+    "reviewed_frames": 30,
+    "report_completed_fields": 90,
+    "rgb_sha1_against_class_pack_pass": 30,
+    "mask_sizes_and_object_ids_valid": true,
+    "instance_mask_boxes_pixel_counts_and_semantic_classes_match": true,
+    "quoted_box_sizes_and_visibility_match_source": true,
+    "rgb_overlay_links_valid": 60,
+    "visible_object_observations": {
+      "bus": 30,
+      "person": 32,
+      "car": 14
+    },
+    "zero_pixel_observations": {
+      "car": 308,
+      "person": 149
+    },
+    "small_car_boxes_one_side_below_20": 8,
+    "bus_visibility_range": [
+      0.66,
+      0.989
+    ],
+    "primary_person_visibility_range": [
+      0.999,
+      1.0
+    ],
+    "visibility_recomputed_from_unoccluded_area": false,
+    "scope": "Numerical consistency and image-based review; no 3D transforms, motion or actual weather configuration inferred from a still image.",
+    "report_sha256": "1db424e5d8a0b3df9605410e529e8c056ddf80cf197c7f6b549d1597acd40aa9",
+    "visual_review": "All 30 RGB/overlay pairs reviewed in independent visual and numerical passes.",
+    "report_refinements": [
+      "S-01 compliance distinguished from additional occlusion coverage",
+      "No geometric occlusion inferred from darkness",
+      "20x20 AI guidance not treated as a compulsory CARLA filter",
+      "Uncertain tree depth and light-source attribution removed",
+      "Class counts distinguished from label formats and unique actors"
+    ]
+  }
+}

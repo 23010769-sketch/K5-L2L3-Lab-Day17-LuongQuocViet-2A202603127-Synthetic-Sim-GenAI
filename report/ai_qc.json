@@ -1,0 +1,407 @@
+[
+  {
+    "file": "g1_01.png",
+    "group": "g1",
+    "origin": "colab_sd15",
+    "status": "excluded",
+    "reason": "Thay bằng ảnh bám kịch bản hơn. Thay bằng ảnh bám kịch bản hơn. Có bus vàng và ô tô; không có trẻ em xuất hiện từ sau bus. Xe đỏ phải bị cắt mép.",
+    "sha256": "c69d36e209bca4a23105027aa3bf89dc5b8bc8fc3bd6111c61925c712c8d1fdf"
+  },
+  {
+    "file": "g1_02.png",
+    "group": "g1",
+    "origin": "colab_sd15",
+    "status": "excluded",
+    "reason": "Thay bằng ảnh bám kịch bản hơn. Xe tiền cảnh biến dạng: mặt trước xe buýt ghép với hình xe bên trái; không thấy trẻ em theo G1.",
+    "sha256": "98850dc790d430940d6707725976355db5ab86b39c09bc3d4c7f706009882af1"
+  },
+  {
+    "file": "g1_03.png",
+    "group": "g1",
+    "origin": "colab_sd15",
+    "status": "excluded",
+    "reason": "Thay bằng ảnh bám kịch bản hơn. Thay bằng ảnh bám kịch bản hơn. Có minibus trắng và ô tô xa; không có trẻ em. Trên nóc có chi tiết hành lý thiếu tự nhiên.",
+    "sha256": "c36a4b1fb862d1c2d0c27fab43c4064c8fde6a8efd3ee20a0420575b11354004"
+  },
+  {
+    "file": "g1_04.png",
+    "group": "g1",
+    "origin": "colab_sd15",
+    "status": "excluded",
+    "reason": "Thay bằng ảnh bám kịch bản hơn. Camera quá thấp, mặt đường chiếm gần hết ảnh; không thấy trẻ em, xe và bố cục mục tiêu không rõ.",
+    "sha256": "2f0410559c42235f0c113c2127fe1ad96efe4aa44c571033350259c0f474347d"
+  },
+  {
+    "file": "g1_05.png",
+    "group": "g1",
+    "origin": "colab_sd15",
+    "status": "excluded",
+    "reason": "Thay bằng ảnh bám kịch bản hơn. Thay bằng ảnh bám kịch bản hơn. Có bus lớn và một người rất nhỏ ở mép trái; không đủ căn cứ gọi là trẻ em xuất hiện từ sau bus.",
+    "sha256": "0cac91b57f5a330581803e1802f40ddab69fbfb25fa377e5fe6f748041399149"
+  },
+  {
+    "file": "g2_01.png",
+    "group": "g2",
+    "origin": "colab_sd15",
+    "status": "excluded",
+    "reason": "Thay bằng ảnh bám kịch bản hơn. Thay bằng ảnh bám kịch bản hơn. Mưa rõ, trời giống chập tối hơn đêm; thiếu người băng qua, xe mờ vì mưa/ánh sáng.",
+    "sha256": "9998117467e0032cb114ae7b93cfed112232246cf2c5a4c5dce9a28baccb52c6"
+  },
+  {
+    "file": "g2_02.png",
+    "group": "g2",
+    "origin": "colab_sd15",
+    "status": "excluded",
+    "reason": "Thay bằng ảnh bám kịch bản hơn. Thay bằng ảnh bám kịch bản hơn. Đường ướt có đèn nhưng trời còn sáng; không thấy người băng qua, chưa đạt đầy đủ G2.",
+    "sha256": "aae4e8071b37ae70870a61591db8177b5b262d4ac75a438c97997bcfadfaa24e"
+  },
+  {
+    "file": "g2_03.png",
+    "group": "g2",
+    "origin": "colab_sd15",
+    "status": "excluded",
+    "reason": "Thay bằng ảnh bám kịch bản hơn. Thay bằng ảnh bám kịch bản hơn. Đêm, đường ướt, nhiều xe; không thấy người băng qua. Giữ các xe tách được hình dáng.",
+    "sha256": "5bd225331eaae44d7c4c2bf26ad559d768f1bf54c79dfad53639edf70b48afaa"
+  },
+  {
+    "file": "g2_04.png",
+    "group": "g2",
+    "origin": "colab_sd15",
+    "status": "excluded",
+    "reason": "Thay bằng ảnh bám kịch bản hơn. Góc nhìn sát mặt đường cạnh cột, không phải dashcam ở tầm lái xe; thiếu người băng qua.",
+    "sha256": "affba4c5ccf687af11a6b32a2ff50ab1717d21c38a31a2345e536807c234dd55"
+  },
+  {
+    "file": "g2_05.png",
+    "group": "g2",
+    "origin": "colab_sd15",
+    "status": "excluded",
+    "reason": "Thay bằng ảnh bám kịch bản hơn. Thay bằng ảnh bám kịch bản hơn. Đêm và phản chiếu rõ; không thấy người cầm ô/băng qua. Vùng xe xa và đèn có nhiễu.",
+    "sha256": "8fe37e3b386a7c279c22cdd2467377677a8254bcd41b5d613bf94226c0df9743"
+  },
+  {
+    "file": "g3_01.png",
+    "group": "g3",
+    "origin": "colab_sd15",
+    "status": "excluded",
+    "reason": "Thay bằng ảnh bám kịch bản hơn. Thay bằng ảnh bám kịch bản hơn. Ban ngày có xe đỗ, đường rộng hơn ngõ và thiếu nhiều người; hai xe tiền cảnh bị cắt mép.",
+    "sha256": "975adbaccfb525619af87cad975770d17e459bb2c4308efb5476ea2d0d4b8ebf"
+  },
+  {
+    "file": "g3_02.png",
+    "group": "g3",
+    "origin": "colab_sd15",
+    "status": "excluded",
+    "reason": "Thay bằng ảnh bám kịch bản hơn. Thay bằng ảnh bám kịch bản hơn. Phố hẹp hơn các ảnh khác, có một xe đỗ; thiếu nhiều người đi bộ.",
+    "sha256": "d61e221913a702c1b26ccec5d2d94c4f9e2b159565310bc2a81977a6ba338508"
+  },
+  {
+    "file": "g3_03.png",
+    "group": "g3",
+    "origin": "colab_sd15",
+    "status": "excluded",
+    "reason": "Thay bằng ảnh bám kịch bản hơn. Thay bằng ảnh bám kịch bản hơn. Một người quay lưng sát camera, bị cắt ở mép dưới; thiếu xe đỗ và ngõ đông người.",
+    "sha256": "8b0d7e721590c7ab9aabc5304993aca7d8344aa40e53b510bba2fe1c9a4a836a"
+  },
+  {
+    "file": "g3_04.png",
+    "group": "g3",
+    "origin": "colab_sd15",
+    "status": "excluded",
+    "reason": "Thay bằng ảnh bám kịch bản hơn. Thay bằng ảnh bám kịch bản hơn. Có nội thất xe và ô tô phía trước, nhưng đường lớn, không phải ngõ hẹp; không gán box cho riêng bàn tay.",
+    "sha256": "71a40104e582f59656ae5580875ec4b9ec12d34b5913e68eff549cb4b6064724"
+  },
+  {
+    "file": "g3_05.png",
+    "group": "g3",
+    "origin": "colab_sd15",
+    "status": "excluded",
+    "reason": "Thay bằng ảnh bám kịch bản hơn. Thay bằng ảnh bám kịch bản hơn. Có hai ô tô trên đường ban ngày, nhưng đường khá rộng và không có nhiều người đi bộ.",
+    "sha256": "f18476e4d5c7bcfeab702dca2115b668177d57dfc2483815ebec0ccbef489046"
+  },
+  {
+    "file": "g4_01.png",
+    "group": "g4",
+    "origin": "colab_sd15",
+    "status": "excluded",
+    "reason": "Thay bằng ảnh bám kịch bản hơn. Góc máy sát mặt đường, tiền cảnh nhòe chiếm gần hết nửa dưới; không rõ xe/người mục tiêu.",
+    "sha256": "2eb1fcc1e658347c7dac0861a28fdc08327d2b467c5e69aae93fbdc6a073aff9"
+  },
+  {
+    "file": "g4_02.png",
+    "group": "g4",
+    "origin": "colab_sd15",
+    "status": "kept",
+    "reason": "Sương buổi sáng và car đỏ; vật thể xa quá nhỏ/mờ được bỏ qua, không ép có bus/người theo prompt.",
+    "sha256": "23078510b43139c86ee90612119e27801d26a8ea5bcf8f5e1484536717685ba3",
+    "box_counts": {
+      "car": 1
+    }
+  },
+  {
+    "file": "g4_03.png",
+    "group": "g4",
+    "origin": "colab_sd15",
+    "status": "excluded",
+    "reason": "Thay bằng ảnh bám kịch bản hơn. Thay bằng ảnh bám kịch bản hơn. Đường trống trong sương, không có vật thuộc ba lớp đủ rõ; giữ như ảnh âm tính, XML có 0 box.",
+    "sha256": "1816904773727bba336713c990d66120b19c8e01baec15e1c2a78a6f592cd574"
+  },
+  {
+    "file": "g4_04.png",
+    "group": "g4",
+    "origin": "colab_sd15",
+    "status": "kept",
+    "reason": "Sương đêm dày; giữ box phần thân car bên phải còn phân biệt được, không suy box toàn xe chỉ từ đèn.",
+    "sha256": "e041a5c3ed70d90b803232aa190256e64d9c6681ba5a86caa55309ed81c2cc0a",
+    "box_counts": {
+      "car": 1
+    }
+  },
+  {
+    "file": "g4_05.png",
+    "group": "g4",
+    "origin": "colab_sd15",
+    "status": "kept",
+    "reason": "Đường tách nhánh trong sương, car phía trước có kích thước vừa; giữ để đa dạng nền và khoảng cách.",
+    "sha256": "54f2940e05967697d8bd4f5b7fdaa1218862ce8ef8486b3bb8c53d6c9b514695",
+    "box_counts": {
+      "car": 1
+    }
+  },
+  {
+    "file": "g5_01.png",
+    "group": "g5",
+    "origin": "colab_sd15",
+    "status": "excluded",
+    "reason": "Thay bằng ảnh bám kịch bản hơn. Thay bằng ảnh bám kịch bản hơn. Nhiều ô tô, camera thấp; cụm xe sát mép phải có lỗi hình học nhẹ, cần rà khi dùng huấn luyện.",
+    "sha256": "6169c09a388bd97ee18c1d7b82228e7e44d226ae403da953921a2784c9f115ed"
+  },
+  {
+    "file": "g5_02.png",
+    "group": "g5",
+    "origin": "colab_sd15",
+    "status": "kept",
+    "reason": "Lô Colab: nhiều ô tô/van ở phố đông; các xe xa chồng nhau cần occluded, không gán biển hiệu thành vật.",
+    "sha256": "dd7349fc90241d6794598d5970a48258ebf446de247d673de6e8c9837f489669",
+    "box_counts": {
+      "car": 7
+    }
+  },
+  {
+    "file": "g5_03.png",
+    "group": "g5",
+    "origin": "colab_sd15",
+    "status": "kept",
+    "reason": "Lô Colab: góc trong xe và nhiều ô tô, bus ở xa; duy trì biến thể phong cách so với ảnh bổ sung.",
+    "sha256": "936ad2f07e468ca6fdcd04c4e0a3fb914eb7638e7f7e75963876973c333bf576",
+    "box_counts": {
+      "car": 7,
+      "bus": 1
+    }
+  },
+  {
+    "file": "g5_04.png",
+    "group": "g5",
+    "origin": "colab_sd15",
+    "status": "excluded",
+    "reason": "Thay bằng ảnh bám kịch bản hơn. Thay bằng ảnh bám kịch bản hơn. Chỉ có một xe nhỏ phía xa và xe ba bánh gần, cảnh chưa đông; không ép xe ba bánh vào car/bus.",
+    "sha256": "0a45509252b72656217efa3fd1d7812d471b83aaccc5f9f9ec06aa7a88191b55"
+  },
+  {
+    "file": "g5_05.png",
+    "group": "g5",
+    "origin": "colab_sd15",
+    "status": "excluded",
+    "reason": "Thay bằng ảnh bám kịch bản hơn. Xe tiền cảnh méo nặng, cửa/kính và phối cảnh bất thường; không phải bố cục dashcam hướng trước đạt yêu cầu.",
+    "sha256": "13dad18922f82471b1428fbdd5653edf1163dca43f83822a0f56cc9abf8ccaed"
+  },
+  {
+    "file": "g1_06.png",
+    "group": "g1",
+    "origin": "openai_image_gen",
+    "status": "kept",
+    "reason": "Trẻ nhỏ hiện một phần cạnh đầu bus, người lớn trên vỉa hè; đường dân cư khô, giữ làm mức che nhẹ.",
+    "sha256": "73737ed42b39637b9574887bef0f69e8b16981213479b7a3bb178645df6755ff",
+    "box_counts": {
+      "bus": 1,
+      "car": 1,
+      "person": 2
+    }
+  },
+  {
+    "file": "g1_07.png",
+    "group": "g1",
+    "origin": "openai_image_gen",
+    "status": "kept",
+    "reason": "Trẻ đeo cặp ló khỏi mép trái bus xanh, thân bị che; có người lớn và ô tô đỗ phía đối diện.",
+    "sha256": "eb548171857065c374259e340d2e8267501034890938ba1e00589acdb15a1645",
+    "box_counts": {
+      "bus": 1,
+      "car": 1,
+      "person": 2
+    }
+  },
+  {
+    "file": "g1_08.png",
+    "group": "g1",
+    "origin": "openai_image_gen",
+    "status": "kept",
+    "reason": "Trẻ chỉ lộ đầu, tay và một chân ở mép bus trắng; mức che rõ hơn, không mở box sang thân bị bus che.",
+    "sha256": "2bc835d4da55181c71964e2c6d126e5be9076291e7c98927f24d4eea7bdca83e",
+    "box_counts": {
+      "bus": 1,
+      "person": 2
+    }
+  },
+  {
+    "file": "g1_09.png",
+    "group": "g1",
+    "origin": "openai_image_gen",
+    "status": "kept",
+    "reason": "Trẻ với cặp sách xuất hiện từ mép minibus, đường sau mưa; một phần thân/chân còn khuất.",
+    "sha256": "f6d38b818cc5a5017e395f12bee0532ec64b304cafbbdf63cc3beb1ad991202f",
+    "box_counts": {
+      "bus": 1,
+      "car": 1,
+      "person": 2
+    }
+  },
+  {
+    "file": "g2_06.png",
+    "group": "g2",
+    "origin": "openai_image_gen",
+    "status": "kept",
+    "reason": "Người áo mưa vàng băng trên vạch qua đường, mưa đêm rõ, có car và bus hai bên.",
+    "sha256": "db1a6bbb91aba83cb0629bccfbf243d89ea2d9560e5b5b0313f59a090bef4adc",
+    "box_counts": {
+      "person": 1,
+      "car": 3,
+      "bus": 1
+    }
+  },
+  {
+    "file": "g2_07.png",
+    "group": "g2",
+    "origin": "openai_image_gen",
+    "status": "kept",
+    "reason": "Người cầm ô đi ngang vạch sang đường, đêm mưa, car đỏ và bus xanh; box person không bao cả tán ô.",
+    "sha256": "1d664d3347a0e4ad73c82cbdf610e97c25345048f90986d179443a13f65b5954",
+    "box_counts": {
+      "person": 2,
+      "car": 1,
+      "bus": 1
+    }
+  },
+  {
+    "file": "g2_08.png",
+    "group": "g2",
+    "origin": "openai_image_gen",
+    "status": "kept",
+    "reason": "Hai người áo mưa xanh/cam băng qua, van và sedan đỗ; có người nhỏ trong nền quán, cần kiểm tra box che khuất.",
+    "sha256": "f2cb70d04c94fc11b6802b7538600e9732aa1a823c2e3afa5280bbf63b82e6d4",
+    "box_counts": {
+      "person": 4,
+      "car": 2
+    }
+  },
+  {
+    "file": "g2_09.png",
+    "group": "g2",
+    "origin": "openai_image_gen",
+    "status": "kept",
+    "reason": "Người áo xám băng ngang trước camera; bus vàng, hatchback và người nền; trời tối, mưa và phản chiếu rõ.",
+    "sha256": "9563af152c21fdd87a47f5ac7ae1a65125dc557bfdaab12e01b0bee63a7c6b34",
+    "box_counts": {
+      "person": 5,
+      "bus": 1,
+      "car": 1
+    }
+  },
+  {
+    "file": "g3_06.png",
+    "group": "g3",
+    "origin": "openai_image_gen",
+    "status": "kept",
+    "reason": "Ngõ hẹp ban ngày, hai người phía trái và hai xe đỗ; vật thể tách biệt, nhà phố và dây điện rõ.",
+    "sha256": "aaa8a3cc50c09de810f7bef5403ff029097378bfa77049269e0a9aab8bd6cce3",
+    "box_counts": {
+      "person": 2,
+      "car": 2
+    }
+  },
+  {
+    "file": "g3_07.png",
+    "group": "g3",
+    "origin": "openai_image_gen",
+    "status": "kept",
+    "reason": "Ngõ chật, một người đi xa và hai người cạnh quán; xe tải giao hàng và hatchback đều thuộc car.",
+    "sha256": "3377b4dbf4ce8f4716eb55d6a0cf2149cdea1a1a4fd9fe91d6b18d2e7a038384",
+    "box_counts": {
+      "person": 3,
+      "car": 2
+    }
+  },
+  {
+    "file": "g3_08.png",
+    "group": "g3",
+    "origin": "openai_image_gen",
+    "status": "kept",
+    "reason": "Ngõ hẹp có ba người, xe con xám và van đỏ đỗ; một người đứng trong cửa bị khung cửa che một phần.",
+    "sha256": "3b97a7da6c95f1a31532ac7934ca0f0712d6e559dd57c47f7dd57707825319df",
+    "box_counts": {
+      "person": 3,
+      "car": 2
+    }
+  },
+  {
+    "file": "g3_09.png",
+    "group": "g3",
+    "origin": "openai_image_gen",
+    "status": "kept",
+    "reason": "Ngõ ban ngày, ba người gồm người mang túi, sedan và xe tải nhỏ; van bị người phía trước che một phần.",
+    "sha256": "61e25b8ef7737bf2a50fbd862081a892698340cdf3c0dbff97522e595a69aeb3",
+    "box_counts": {
+      "person": 3,
+      "car": 2
+    }
+  },
+  {
+    "file": "g4_06.png",
+    "group": "g4",
+    "origin": "openai_image_gen",
+    "status": "kept",
+    "reason": "Sương sáng, bus xanh, hatchback, người ven đường và người lái xe hai bánh xa; chỉ gán phần người nhận diện được.",
+    "sha256": "88f3b25929561225e7194cf666db634ae3bffa49d2bc023636ce7b59fe24a983",
+    "box_counts": {
+      "bus": 1,
+      "car": 1,
+      "person": 2
+    }
+  },
+  {
+    "file": "g5_06.png",
+    "group": "g5",
+    "origin": "openai_image_gen",
+    "status": "kept",
+    "reason": "Giờ tan tầm, hàng xe/bus và người ở trạm; hai người lái xe máy được gán person, không gán xe máy.",
+    "sha256": "a47f5f913ab4ca3e952ffb62efcbc63a4f8ce2730147b01643b0472260643ea5",
+    "box_counts": {
+      "bus": 1,
+      "car": 6,
+      "person": 4
+    }
+  },
+  {
+    "file": "g5_07.png",
+    "group": "g5",
+    "origin": "openai_image_gen",
+    "status": "kept",
+    "reason": "Ba sedan, bus và người đi bộ/người lái xe máy; bus chạm mép ảnh, có mẫu cắt mép và che khuất.",
+    "sha256": "4cdc797f5adac16fe5ec3081657ebe6ef7ac4648e7475dc20fa226c5f47f98fa",
+    "box_counts": {
+      "bus": 1,
+      "car": 3,
+      "person": 4
+    }
+  }
+]
